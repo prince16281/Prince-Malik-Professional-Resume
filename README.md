@@ -1,83 +1,73 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Prince Malik
-
-### Software Developer | AI Enthusiast | Automation Professional
+# 👋 Prince Malik
+### 🌍 International Resume & CV Portfolio
 
 **B.Tech in Computer Science & Engineering | 2023**
 
-[![Python](https://img.shields.io/badge/Python-Developer-blue?style=for-the-badge&logo=python)](https://www.python.org/)
-[![AI](https://img.shields.io/badge/AI-Applications-purple?style=for-the-badge&logo=google-gemini)](https://ai.google.dev/)
-[![Automation](https://img.shields.io/badge/Automation-Expert-green?style=for-the-badge)](#)
+A collection of my country-specific professional resumes and CVs.
+
+[![Resume Portfolio](https://img.shields.io/badge/Professional-Resume_Portfolio-blue?style=for-the-badge)](#my-international-resumes)
+[![PDF Documents](https://img.shields.io/badge/Documents-15_PDFs-red?style=for-the-badge&logo=adobeacrobatreader)](#my-international-resumes)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/prince16281)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 📄 About This Portfolio
 
-I'm Prince Malik, a Computer Science graduate with approximately 2 years of professional experience as a Full Stack Developer at SmartData Enterprises.
+Welcome to my professional resume portfolio.
 
-I have hands-on experience in software development, Python automation, AI-powered applications, browser extensions, web scraping, database management, and API integration.
+This repository contains my updated, country-specific resumes and CVs, prepared for international job applications.
 
-I'm passionate about using Artificial Intelligence and automation to solve practical problems and improve productivity.
+Each document is tailored to the respective country's job market and application requirements.
 
-## 💻 Technical Skills
+## 🌍 My International Resumes
 
-| Category | Skills |
-|---|---|
-| Programming | Python, JavaScript, Dart, SQL |
-| Frameworks | .NET Core, Angular, Flutter |
-| AI & Automation | AI APIs, Gemini API integration, Speech-to-Text, Web Scraping |
-| Backend | REST APIs, Supabase, PostgreSQL, MySQL |
-| Testing | Manual Testing, API Testing, Postman |
-| Tools | Git, GitHub, VS Code, Android Studio |
+Choose the relevant country below to view or download my resume in PDF format.
 
-## 📂 My Professional Resumes
+| Country | Resume / CV | Document |
+|:---|:---|:---:|
+| 🇨🇭 Switzerland | Switzerland CV | [📥 View / Download PDF](./Prince_Malik_CV_Switzerland.pdf) |
+| 🇸🇪 Sweden | Sweden CV | [📥 View / Download PDF](./Prince_Malik_CV_Sweden.pdf) |
+| 🇪🇸 Spain | Spain CV | [📥 View / Download PDF](./Prince_Malik_CV_Spain.pdf) |
+| 🇳🇿 New Zealand | New Zealand CV | [📥 View / Download PDF](./Prince_Malik_CV_New_Zealand.pdf) |
+| 🇮🇹 Italy | Italy CV | [📥 View / Download PDF](./Prince_Malik_CV_Italy.pdf) |
+| 🇮🇪 Ireland | Ireland CV | [📥 View / Download PDF](./Prince_Malik_CV_Ireland.pdf) |
+| 🇬🇷 Greece | Greece CV | [📥 View / Download PDF](./Prince_Malik_CV_Greece.pdf) |
+| 🇩🇪 Germany | Germany CV | [📥 View / Download PDF](./Prince_Malik_CV_Germany.pdf) |
+| 🇫🇷 France | France CV | [📥 View / Download PDF](./Prince_Malik_CV_France.pdf) |
+| 🇩🇰 Denmark | Denmark CV | [📥 View / Download PDF](./Prince_Malik_CV_Denmark.pdf) |
+| 🇦🇺 Australia | Australia Resume | [📥 View / Download PDF](./Prince_Malik_Resume_Australia.pdf) |
+| 🇵🇱 Poland | Poland CV | [📥 View / Download PDF](./Prince_Malik_CV_Poland.pdf) |
+| 🇲🇹 Malta | Malta CV | [📥 View / Download PDF](./Prince_Malik_CV_Malta.pdf) |
+| 🇱🇺 Luxembourg | Luxembourg CV | [📥 View / Download PDF](./Prince_Malik_CV_Luxembourg.pdf) |
+| 🇳🇴 Norway | Norway CV | [📥 View / Download PDF](./Prince_Malik_CV_Norway.pdf) |
 
-Choose the resume relevant to the opportunity:
+---
 
-| Resume | Download |
-|---|---|
-| 🐍 Python Developer | [View / Download PDF](./Prince_Malik_Python_Developer_Resume.pdf) |
-| 🤖 AI Application Developer | [View / Download PDF](./Prince_Malik_Resume_AIML.pdf) |
-| 🧪 QA Engineer | [View / Download PDF](./Prince_Malik_QA_Testing_Resume.pdf) |
+## 📌 Important Information
 
-## 🛠️ Featured Projects
+- All documents are provided in PDF format.
+- Each resume is prepared for its respective country's job market.
+- Please select the appropriate CV when considering my profile for an opportunity.
+- Documents can be viewed online or downloaded directly.
 
-- **InterviewAI:** AI-powered interview preparation application.
-- **Find Sponsorship:** Python application for identifying visa-sponsored job opportunities.
-- **Europa Jobs:** Browser extension for European job data extraction.
-- **Get Jobs Finland:** Automated Finnish job listing extractor.
-- **Filter Jobs Extension:** Job description cleaning and filtering tool.
+## 📬 Contact Information
 
-## 🎯 Career Interests
-
-- Software Development
-- Python Development
-- AI Application Development
-- QA Engineering & Testing
-- Automation & Data Operations
-- Technical Support & IT Operations
-
-## 🌍 Open to Opportunities
-
-Currently exploring global career opportunities, particularly in the Netherlands.
-
-Open to relocation and opportunities with appropriate work authorization or employer sponsorship.
-
-## 📬 Contact Me
-
+- **Name:** Prince Malik
 - **Email:** prince1628malikmzn3@gmail.com
 - **Phone:** +91 8077300493
-- **GitHub:** [prince16281](https://github.com/prince16281)
+- **GitHub:** [github.com/prince16281](https://github.com/prince16281)
 
 ---
 
 <div align="center">
 
-### Thank you for visiting my portfolio! ⭐
+### ⭐ Thank you for visiting my Resume Portfolio!
+
+**Prince Malik | International Career Opportunities**
 
 </div>
